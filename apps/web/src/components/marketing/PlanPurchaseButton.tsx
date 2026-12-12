@@ -21,7 +21,7 @@ export function PlanPurchaseButton({
   variant?: "default" | "light" | "ghost-light" | "outline" | "secondary";
   size?: "default" | "sm" | "lg";
 }) {
-  const base = getAdminUrl();
+  const base = process.env.NEXT_PUBLIC_ADMIN_URL!;
   const href = `${base}/register?plan=${encodeURIComponent(planId)}&billing=${billing}`;
   console.log("PlanPurchaseButton href:", href);
   return (
