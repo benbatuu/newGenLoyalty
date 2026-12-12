@@ -23,7 +23,6 @@ export function PlanPurchaseButton({
 }) {
   const base = process.env.NEXT_PUBLIC_ADMIN_URL!;
   const href = `${base}/register?plan=${encodeURIComponent(planId)}&billing=${billing}`;
-  console.log("PlanPurchaseButton href:", href);
   return (
     <Button asChild variant={variant} size={size} className={cn("min-h-11", className)} data-cursor="hot">
       <a href={href} rel="noopener">
